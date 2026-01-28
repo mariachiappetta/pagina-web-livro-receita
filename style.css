@@ -1,3 +1,18 @@
+
+body{
+  background-image: url(assets/pagina-receita-image.jpg);
+  background-size: cover; /*cobrir toda área visível*/
+}
+
+#page {
+  border-sizing: border-box; /*faz com que o padding e a borda sejam incluídos na largura total do elemento*/
+  width: 800px; /*largura*/
+  padding: 24px;
+  background-color: #F0E8C2;
+  border-radius: 24px;
+  margin: 48px auto; /*48px serve para vertical e auto (centralizar) para horizontal*/
+}
+
 img {
   border-radius: 16px;
 
