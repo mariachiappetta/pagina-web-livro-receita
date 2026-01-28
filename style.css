@@ -8,8 +8,8 @@
    font-family: "Alice", serif;
    line-height: 150%;
    color: #573A37;
-
 }
+
 body{
   background-image: url(assets/pagina-receita-image.jpg);
   background-size: cover; /*cobrir toda área visível*/
@@ -21,18 +21,16 @@ body{
   padding: 24px;
   background-color: #F0E8C2;
   border-radius: 24px;
-  margin: 48px auto; /*48px serve para vertical e auto (centralizar) para horizontal*/
+  margin: 48px auto 28px; /*48px serve para vertical e auto (centralizar) para horizontal*/
 }
 
 img {
   border-radius: 16px;
-
 }
 
 main{ 
   padding: 24px;
 }
-
 
 #about p + p {
   margin-top: 12px;
@@ -48,13 +46,12 @@ h1 {
   margin-bottom: 4px;
 }
 
-ul + section {
-  margin-top: 24px;
-}
-
 ul {
   padding-left: 24px;
+}
 
+ul + section {
+  margin-top: 24px;
 }
 
 h2 {
@@ -67,3 +64,12 @@ h1, h2 {
   line-height: 150%; 
 }
 
+footer {
+  color: #F0E8C2;
+  text-align: center;
+  padding-bottom: 48px;
+}
+
+footer img {
+  vertical-align: middle;
+}
